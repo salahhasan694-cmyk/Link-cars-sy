@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-[#f6f8f7] text-[#1b1f1d]; }
+@layer components {
+  .btn { @apply rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white; }
+  .btn-o { @apply rounded-xl border border-brand bg-white px-4 py-2.5 text-sm font-semibold text-brand; }
+  .btn-wa { @apply w-full rounded-xl bg-[#25d366] px-4 py-3 text-base font-bold text-white; }
+  .inp { @apply w-full rounded-xl border border-[#dde4df] bg-white p-2.5 text-sm; }
+  .lbl { @apply mb-0.5 block text-xs text-gray-500; }
+  .card { @apply overflow-hidden rounded-2xl border border-[#dde4df] bg-white; }
+}
